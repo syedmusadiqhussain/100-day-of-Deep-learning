@@ -9,7 +9,7 @@
     <a href="https://github.com/syedmusadiqhussain/100-day-of-Deep-learning">
       <img src="https://img.shields.io/github/stars/syedmusadiqhussain/100-day-of-Deep-learning?style=social" alt="GitHub stars" />
     </a>
-    <a href="https://www.linkedin.com/in/your-linkedin-handle">
+    <a href="https://www.linkedin.com/in/syed-musadiq-hussain-9ba797336/">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&style=flat-square" alt="LinkedIn" />
     </a>
   </p>
@@ -364,8 +364,8 @@ This is a suggested progression using the materials in this repository. Adjust a
   <h2>🤝 Let&apos;s Connect</h2>
   <p>
     <a href="https://github.com/syedmusadiqhussain">GitHub</a> ·
-    <a href="https://www.linkedin.com/in/your-linkedin-handle">LinkedIn</a> ·
-    <a href="mailto:youremail@example.com">Email</a>
+    <a href="https://www.linkedin.com/in/syed-musadiq-hussain-9ba797336/">LinkedIn</a> ·
+    <a href="mailto:syedmusadiqhussain9@gmail.com">syedmusadiqhussain9@gmail.com</a>
   </p>
   <sub>Building deep learning intuition, one notebook at a time.</sub>
 </div>
